@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Consulta nutricional inicial",
+    "descripcion": "Evaluación del estado nutricional, anamnesis alimentaria y pautas básicas.",
+    "precio": 15000
+  },
+  {
+    "id": 2,
+    "nombre": "Plan alimentario mensual",
+    "descripcion": "Plan personalizado de 4 semanas según objetivos y estilo de vida.",
+    "precio": 35000
+  },
+  {
+    "id": 3,
+    "nombre": "Seguimiento quincenal",
+    "descripcion": "Control de evolución, ajustes del plan y recomendaciones.",
+    "precio": 12000
+  },
+  {
+    "id": 4,
+    "nombre": "Asesoramiento deportivo",
+    "descripcion": "Plan nutricional para rendimiento y recuperación deportiva.",
+    "precio": 20000
+  }
+]

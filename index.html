@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Consultoría Nutricional</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/logo.png" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header>
+  <h1>Consultoría Nutricional</h1>
+  <p>Simulá tu cotización y elegí el plan ideal para vos 🍎</p>
+</header>
+  <main>
+    <section id="lista-servicios" class="container"></section>
+
+    <section id="carrito">
+      <h2>Tu cotización</h2>
+      <ul id="items-carrito"></ul>
+      <p id="total">Total: $0</p>
+      <button id="btn-solicitar">Solicitar Cotización</button>
+    </section>
+
+    <section id="historial">
+      <h2>Historial de Cotizaciones</h2>
+      <ul id="historial-lista"></ul>
+      <button id="btn-limpiar">Limpiar Historial</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Consultoría Nutricional - Proyecto Final JavaScript</p>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/dom.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
